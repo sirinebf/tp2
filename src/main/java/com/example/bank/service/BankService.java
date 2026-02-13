@@ -45,4 +45,16 @@ public class BankService {
     acc.balance = acc.balance.add(amount);
     return acc.balance;
   }
+
+    public BigDecimal withdraw(String accountId, BigDecimal amount) {
+    if (amount == null || amount.compareTo(BigDecimal.ZERO) <= 0) {
+      throw new InvalidAmountException("Amount must be > 0");
+    }
+    Account acc = db.get(accountId);
+    if (acc == null) {
+      throw new UnknownAccountException("Unknown accountId: " + accountId);
+    }
+    acc.balance = acc.balance.substract(amount);
+    return acc.balance;
+  }
 }

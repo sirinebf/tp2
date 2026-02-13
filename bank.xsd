@@ -49,8 +49,8 @@
 <xsd:element name="WithdrawRequest">
     <xsd:complexType>
         <xsd:sequence>
-            <xsd:element name="accountId" type="xs:string"/>
-            <xsd:element name="amount" type="xs:decimal"/>
+            <xsd:element name="accountId" type="xsd:string"/>
+            <xsd:element name="amount" type="xsd:decimal"/>
         </xsd:sequence>
     </xsd:complexType>
 </xsd:element>
@@ -59,10 +59,11 @@
 <xsd:element name="WithdrawResponse">
     <xsd:complexType>
         <xsd:sequence>
-            <xsd:element name="newBalance" type="xs:decimal"/>
+            <xsd:element name="newBalance" type="xsd:decimal"/>
         </xsd:sequence>
     </xsd:complexType>
 </xsd:element>
+
 
 
 </xsd:schema>

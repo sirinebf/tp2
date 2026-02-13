@@ -39,4 +39,6 @@ public class WebServiceConfig {
   public XsdSchema bankSchema() {
     return new SimpleXsdSchema(new ClassPathResource("bank.xsd"));
   }
+
+  
 }
